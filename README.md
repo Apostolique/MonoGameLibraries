@@ -186,6 +186,15 @@ Add your library at <https://github.com/Apostolique/MonoGameLibraries/>.
 ```
  
 ```
+# Shaders
+
+* **Yotsuba Shader**
+  * `Write shaders in C# and compile them to SPIR-V, GLSL, HLSL, MSL and WGSL. Works with MonoGame, KNI, FNA and Godot through a NuGet package and the dotnet yotsuba tool.`
+  * <https://yotsubashader.com/>
+
+```
+ 
+```
 # Build Tools
 
 * **GameBundle**
