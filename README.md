@@ -100,6 +100,10 @@ Add your library at <https://github.com/Apostolique/MonoGameLibraries/>.
 * **MonoSound**
   * `An audio-processing library that allows for easy creation of SoundEffects without having to use the content pipeline, application of SoLoud sound filters to sounds and streaming from audio files.`
   * <https://github.com/absoluteAquarian/MonoSound>
+ 
+* **Duack**
+  * `A game audio library for MonoGame, KNI and FlatRedBall games: smooth music transitions and volume control, with one setup that runs on desktop and in the browser.`
+  * <https://github.com/ultimateownsz/Duack>
 
 ```
  
